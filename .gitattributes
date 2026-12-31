@@ -1,0 +1,8 @@
+# Git detects text files and stores them with Linux line endings (LF)
+* text=auto
+
+# These must keep LF on Windows too, or they fail inside Linux containers
+*.sh text eol=lf
+Dockerfile text eol=lf
+Dockerfile.* text eol=lf
+*.Dockerfile text eol=lf

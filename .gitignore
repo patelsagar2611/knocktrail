@@ -1,0 +1,51 @@
+# Private working files
+CLAUDE.md
+CLAUDE.local.md
+AGENTS.md
+.claude/
+plan/
+notes/
+
+# Local secrets
+.env
+.env.*
+!.env.example
+secrets.json
+appsettings.Local.json
+appsettings.*.Local.json
+*.pfx
+*.pem
+*.key
+
+# .NET
+bin/
+obj/
+artifacts/
+TestResults/
+*.trx
+*.coverage
+coverage.cobertura.xml
+*.nupkg
+*.binlog
+
+# Node
+node_modules/
+dist/
+coverage/
+.vite/
+*.tsbuildinfo
+npm-debug.log*
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+
+# VS Code
+.vscode/
+
+# Operating system
+Thumbs.db
+Desktop.ini
+.DS_Store
