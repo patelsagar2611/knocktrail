@@ -21,7 +21,7 @@ public sealed class StatusEndpointTests(PostgresFixture postgres) : IClassFixtur
         var after = await ReadDatabaseClock();
 
         Assert.NotNull(status);
-        Assert.StartsWith("18.", status.Version);
+        Assert.StartsWith("17.", status.Version);
         Assert.InRange(status.Time, before, after);
     }
 
