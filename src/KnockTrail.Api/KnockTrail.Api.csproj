@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <ItemGroup>
+    <ProjectReference Include="../KnockTrail.Core/KnockTrail.Core.csproj" />
+    <ProjectReference Include="../KnockTrail.Data/KnockTrail.Data.csproj" />
+    <ProjectReference Include="../KnockTrail.Metrics/KnockTrail.Metrics.csproj" />
+    <ProjectReference Include="../KnockTrail.Pack.Manufacturer/KnockTrail.Pack.Manufacturer.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Used by the "dotnet ef" command only. It is not part of the running app. -->
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" PrivateAssets="all" />
+  </ItemGroup>
+</Project>

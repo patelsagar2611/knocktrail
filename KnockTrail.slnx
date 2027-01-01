@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/KnockTrail.Api/KnockTrail.Api.csproj" />
+    <Project Path="src/KnockTrail.Core/KnockTrail.Core.csproj" />
+    <Project Path="src/KnockTrail.Data/KnockTrail.Data.csproj" />
+    <Project Path="src/KnockTrail.Metrics/KnockTrail.Metrics.csproj" />
+    <Project Path="src/KnockTrail.Pack.Manufacturer/KnockTrail.Pack.Manufacturer.csproj" />
+    <Project Path="src/KnockTrail.Simulator/KnockTrail.Simulator.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/KnockTrail.Tests/KnockTrail.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tools/">
+    <Project Path="tools/KnockTrail.Demo/KnockTrail.Demo.csproj" />
+  </Folder>
+</Solution>

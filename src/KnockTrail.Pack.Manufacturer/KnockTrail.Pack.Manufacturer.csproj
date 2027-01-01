@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../KnockTrail.Core/KnockTrail.Core.csproj" />
+    <ProjectReference Include="../KnockTrail.Metrics/KnockTrail.Metrics.csproj" />
+    <ProjectReference Include="../KnockTrail.Simulator/KnockTrail.Simulator.csproj" />
+  </ItemGroup>
+</Project>

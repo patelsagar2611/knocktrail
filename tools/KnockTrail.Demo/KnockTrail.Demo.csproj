@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/KnockTrail.Data/KnockTrail.Data.csproj" />
+    <ProjectReference Include="../../src/KnockTrail.Simulator/KnockTrail.Simulator.csproj" />
+    <ProjectReference Include="../../src/KnockTrail.Pack.Manufacturer/KnockTrail.Pack.Manufacturer.csproj" />
+  </ItemGroup>
+</Project>

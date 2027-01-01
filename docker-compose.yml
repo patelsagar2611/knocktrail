@@ -1,0 +1,23 @@
+# PostgreSQL for local work only.
+# The password is public on purpose. The port is open to this computer only,
+# and the database holds nothing but simulated data.
+name: knocktrail
+
+services:
+  db:
+    image: postgres:18
+    environment:
+      POSTGRES_DB: knocktrail
+      POSTGRES_PASSWORD: local-only
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - db-data:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "postgres", "-d", "knocktrail"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+volumes:
+  db-data:

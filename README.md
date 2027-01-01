@@ -6,7 +6,25 @@ It will connect production, orders, returns and payments, so that an owner can s
 
 ## Status
 
-This project is at an early stage. There is nothing to run yet.
+This project is at an early stage. It starts, and shows one page that reads from the database. There are no dashboards yet.
+
+## Run it
+
+You need [.NET 10 SDK](https://dotnet.microsoft.com/download), [Node.js](https://nodejs.org) 22.12 or newer, [Docker](https://www.docker.com/products/docker-desktop/) and [PowerShell](https://github.com/PowerShell/PowerShell) 7.4 or newer.
+
+```powershell
+./dev.ps1 setup
+./dev.ps1 run
+```
+
+Then open http://localhost:5173.
+
+| Command | What it does |
+|---|---|
+| `./dev.ps1 setup` | Installs packages, starts PostgreSQL and updates its tables |
+| `./dev.ps1 run` | Starts the API and the web app, with reload |
+| `./dev.ps1 test` | Runs all tests and checks the web app |
+| `./dev.ps1 migrate` | Updates the tables, and never changes data |
 
 ## Data
 
